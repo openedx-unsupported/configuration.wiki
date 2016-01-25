@@ -468,13 +468,13 @@ DatabaseError: (1146, "Table 'edxapp.dark_lang_darklangconfig' doesn't exist")
 Then this means that your database is outdated and needs to be migrated.  
 ```
 sudo su edxapp
-./manage.py lms syncdb --migrate --settings=devstack
+ ./manage.py lms migrate --settings=devstack
 ```
 
 and then do the same thing for Studio with 
 ```
 sudo su edxapp
-./manage.py cms syncdb --migrate --settings=devstack
+./manage.py cms migrate --settings=devstack
 ```
 
 ## FactoryError on oAuthTests:
