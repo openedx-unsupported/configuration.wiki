@@ -49,10 +49,10 @@ wget https://raw.githubusercontent.com/edx/configuration/master/util/install/ans
 wget https://raw.githubusercontent.com/edx/configuration/master/util/install/sandbox.sh -O - | bash
    ```
 
-   If you want to install an [Open edX release](https://openedx.atlassian.net/wiki/display/DOC/Open+edX+Releases), such as Cypress, just set the `OPENEDX_RELEASE` variable before running the scripts. For example:
+   If you want to install an [Open edX release](https://openedx.atlassian.net/wiki/display/DOC/Open+edX+Releases), such as Dogwood, just set the `OPENEDX_RELEASE` variable before running the scripts. For example:
 
    ```
-export OPENEDX_RELEASE=named-release/cypress
+export OPENEDX_RELEASE=named-release/dogwood
 wget https://raw.githubusercontent.com/edx/configuration/master/util/install/ansible-bootstrap.sh -O - | sudo bash
 wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/sandbox.sh -O - | bash
    ```
