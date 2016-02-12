@@ -80,6 +80,8 @@ git clone https://github.com/edx/configuration
 
       ```
 cd /var/tmp/configuration
+export OPENEDX_RELEASE=named-release/dogwood
+git checkout ${OPENEDX_RELEASE}
 sudo pip install -r requirements.txt
       ```
 
