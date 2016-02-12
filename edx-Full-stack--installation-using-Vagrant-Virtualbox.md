@@ -6,7 +6,7 @@ These are installation instructions for the [edX Full Stack](https://github.com/
 ```
 mkdir fullstack
 cd fullstack
-curl -L https://raw.githubusercontent.com/edx/configuration/master/vagrant/release/fullstack/Vagrantfile > Vagrantfile
+curl -L https://raw.githubusercontent.com/edx/configuration/named-release/dogwood/vagrant/release/fullstack/Vagrantfile > Vagrantfile
 vagrant plugin install vagrant-hostsupdater
 vagrant up
 ```
