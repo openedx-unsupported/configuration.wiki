@@ -83,6 +83,7 @@ cd /var/tmp/configuration
 export OPENEDX_RELEASE=named-release/dogwood
 git checkout ${OPENEDX_RELEASE}
 sudo pip install -r requirements.txt
+sudo pip install setuptools --upgrade
       ```
 
       Run the edx_sandbox.yml playbook in the configuration/playbooks directory
