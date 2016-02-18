@@ -71,7 +71,7 @@ Before installing and using the edX Developer Stack, you should:
 
     * The first time you create the virtual machine (VM) instance, Vagrant will download the base box, which is about 4GB. If you destroy and recreate the VM, Vagrant will re-use the box it downloaded.
 
-    * Alternatively, the base box can also be downloaded using [Torrent](https://s3.amazonaws.com/edx-static/vagrant-images/cypress-devstack.box?torrent). Once downloaded, you can add the box using 'vagrant box add (path-to-box-file) (box-name)'. The 'box-name' needs to be configured so that the vagrant file will pick up the correct box when it runs. You can find the correct box name by starting 'vagrant up' and stopping it before it starts downloading the box directly. 
+    * Alternatively, the base box can also be downloaded using [Torrent](https://s3.amazonaws.com/edx-static/vagrant-images/cypress-devstack.box?torrent). Once downloaded, you can add the box using 'vagrant box add (box-name) (path-to-box-file)'. The 'box-name' needs to be configured so that the vagrant file will pick up the correct box when it runs. You can find the correct box name by starting 'vagrant up' and stopping it before it starts downloading the box directly. 
     
             $ vagrant up
             Bringing machine 'default' up with 'virtualbox' provider...
