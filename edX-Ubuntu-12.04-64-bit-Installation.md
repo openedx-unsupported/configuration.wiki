@@ -62,6 +62,7 @@ wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/i
     Perform the steps below
 
     ```
+sudo apt-get update -y
 sudo apt-get install -y build-essential software-properties-common python-software-properties curl git-core libxml2-dev libxslt1-dev libfreetype6-dev python-pip python-apt python-dev libxmlsec1-dev swig libmysqlclient-dev
 sudo pip install --upgrade pip
 sudo pip install --upgrade virtualenv
