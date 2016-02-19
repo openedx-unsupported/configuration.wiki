@@ -59,7 +59,7 @@ wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/i
 
 * Manual installation
 
-    Perform the steps below
+    This will install the latest master versions of everything.  If you want a specific version, such as a named release like Dogwood, use the automatic instructions, or read those shell scripts to learn how to install manually.
 
     ```
 sudo apt-get update -y
