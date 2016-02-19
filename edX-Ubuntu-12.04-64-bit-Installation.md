@@ -57,7 +57,7 @@ wget https://raw.githubusercontent.com/edx/configuration/master/util/install/ans
 wget https://raw.githubusercontent.com/edx/configuration/$OPENEDX_RELEASE/util/install/sandbox.sh -O - | bash
    ```
 
-* Manual installation (does what the script does)
+* Manual installation
 
     Perform the steps below
 
@@ -81,16 +81,14 @@ git clone https://github.com/edx/configuration
 
       ```
 cd /var/tmp/configuration
-export OPENEDX_RELEASE=named-release/dogwood
-git checkout ${OPENEDX_RELEASE}
 sudo pip install -r requirements.txt
 sudo pip install setuptools --upgrade
       ```
 
       Run the edx_sandbox.yml playbook in the configuration/playbooks directory
-       ```
+      ```
 cd /var/tmp/configuration/playbooks && sudo ansible-playbook -c local ./edx_sandbox.yml -i "localhost,"
-       ```
+      ```
 
 **Note: If you are running on an older version of the configuration repo, use the variable 'edx_platform_commit' instead.**
 
