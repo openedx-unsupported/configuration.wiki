@@ -1,3 +1,9 @@
+####  Depreciated
+
+The documentation in this wiki is depreciated, and is being replaced by the [Open EdX Ops Wiki](https://openedx.atlassian.net/wiki/collector/pages.action?key=OpenOPS)
+
+All the information below is being kept here for historical purposes - Please contribute new updates to the [Open EdX Ops Wiki](https://openedx.atlassian.net/wiki/collector/pages.action?key=OpenOPS)
+
 # About
 
 This repo holds the scripts used to set up and operate the edX
