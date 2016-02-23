@@ -1,4 +1,4 @@
-####  Depreciated
+#  Depreciated
 
 The documentation in this wiki is depreciated, and is being replaced by the [Open EdX Ops Wiki](https://openedx.atlassian.net/wiki/collector/pages.action?key=OpenOPS)
 
