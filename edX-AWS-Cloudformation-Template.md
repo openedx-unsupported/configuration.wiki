@@ -1,3 +1,8 @@
+This documentation is deprecated
+===============
+
+EdX.org no longer supports or improves the cloudformation code to build out OpenEdX installations.  
+
 ### Building the stack with CloudFormation
 
 The first step is to provision the CloudFormation stack.  There are
