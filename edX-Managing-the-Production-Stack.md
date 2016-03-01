@@ -1,1 +1,1 @@
-This page has been migrated. Please visit https://github.com/edx/configuration/wiki/edX-Managing-the-Full-Stack
+Migrated to the [Confluence wiki](https://openedx.atlassian.net/wiki/display/OpenOPS/Managing+OpenEdX+Tips+and+Tricks).
