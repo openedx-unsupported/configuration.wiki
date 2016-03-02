@@ -1,1 +1,1 @@
-Migrated to the [Confluence wiki](https://openedx.atlassian.net/wiki/display/OpenOPS/EdX+Proxy+Instructions).
+Migrated to the [Confluence wiki](https://openedx.atlassian.net/wiki/x/vAGXAw).
