@@ -1,1 +1,1 @@
-Migrated to the [Confluence wiki](https://openedx.atlassian.net/wiki/display/OpenOPS/Managing+OpenEdX+Tips+and+Tricks).
+Migrated to the [Confluence wiki](https://openedx.atlassian.net/wiki/x/SQGXAw).
