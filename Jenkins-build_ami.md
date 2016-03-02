@@ -1,1 +1,1 @@
-Migrated to the [Confluence wiki](https://openedx.atlassian.net/wiki/display/OpenOPS/Replicating+Jenkins+Build_ami).
+Migrated to the [Confluence wiki](https://openedx.atlassian.net/wiki/x/vwGXAw).
