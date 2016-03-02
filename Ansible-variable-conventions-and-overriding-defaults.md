@@ -1,1 +1,1 @@
-Migrated to [Confluence](https://openedx.atlassian.net/wiki/display/OpenOPS/Ansible+Stuff).
+Migrated to [Confluence](https://openedx.atlassian.net/wiki/x/rAEsAQ).
