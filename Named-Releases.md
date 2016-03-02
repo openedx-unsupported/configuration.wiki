@@ -1,1 +1,0 @@
-See https://github.com/edx/configuration/wiki/Open-edX-Releases
