@@ -1,1 +1,1 @@
-Migrated to the [Confluence wiki](https://openedx.atlassian.net/wiki/display/OpenOPS/Troubleshooting+Vagrant).
+Migrated to the [Confluence wiki](https://openedx.atlassian.net/wiki/x/wwGXAw).
