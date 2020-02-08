@@ -1,1 +1,1 @@
-Migrated to the [Confluence wiki](https://openedx.atlassian.net/wiki/x/ywCXAw).
+Migrated to [Read The Docs](https://edx.readthedocs.io/projects/edx-installing-configuring-and-running/en/latest/installation/install_devstack.html).
